@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  RemoteViews can't do a real-time frosted blur, so this approximates the
+  "liquid glass" look with a dark gradient card, a thin silver stroke, and a
+  soft diagonal highlight layered on top to read as a glass sheen.
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#1C1C20"
+                android:centerColor="#121214"
+                android:endColor="#09090B"
+                android:type="linear" />
+            <stroke
+                android:width="1dp"
+                android:color="#38C8C8D2" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <gradient
+                android:angle="135"
+                android:startColor="#26FFFFFF"
+                android:centerColor="#08FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>
